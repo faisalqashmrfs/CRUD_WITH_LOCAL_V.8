@@ -1,0 +1,14 @@
+form
+{
+    width: 500px;
+
+    display: flex;
+    flex-direction: column;
+    padding: 40px 60px;
+    margin: 50px auto;
+    box-shadow: 0px 0px 10px 1px rgba(175, 175, 175, 0.669);
+}
+form input 
+{
+    margin-bottom: 20px;
+}

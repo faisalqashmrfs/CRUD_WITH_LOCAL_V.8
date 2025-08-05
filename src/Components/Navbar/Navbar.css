@@ -1,0 +1,25 @@
+nav
+{
+    width: 50vw;
+    position: absolute;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    left: 25vw;
+}
+nav ul
+{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+nav ul a
+{
+    color: #fff;
+    text-decoration: none;
+}
